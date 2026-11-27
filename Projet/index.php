@@ -10,7 +10,7 @@
 	<div class="container-fluid p-auto">
 		<div class="row m-auto">
 			<div class="col-sm-9 bg-secondary rounded m-auto">
-					<?php include 'recherche.php';?>
+					<?php include 'searchbar.php';?>
 			</div>
 			<div class="col-sm-3 bg-secondary rounded m-auto">
 					<img src="bibliodrivelogo.png" class="img-fluid" alt="bibliodrivelogo">
